@@ -33,7 +33,7 @@ export function Resume() {
               href={profile.resume.filePath}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-[10px] border border-[var(--border)] bg-[var(--bg-card)] px-4 py-2.5 text-[14px] font-medium text-[var(--text-primary)] transition-colors duration-200 hover:border-[var(--accent-primary)] hover:text-[var(--accent-primary)]"
+              className="inline-flex items-center gap-2 rounded-[10px] border border-[var(--border)] bg-[var(--bg-card)] px-4 py-2.5 text-[14px] font-medium text-[var(--text-primary)] transition-colors duration-200 hover:border-[var(--accent-primary)] hover:bg-[var(--bg-hover)] hover:text-[var(--accent-primary)]"
             >
               <ExternalLink className="h-4 w-4 text-[var(--accent-primary)]" />
               <span>Preview PDF</span>
@@ -42,7 +42,7 @@ export function Resume() {
             <a
               href={profile.resume.filePath}
               download={profile.resume.fileName}
-              className="inline-flex items-center gap-2 rounded-[10px] bg-[var(--accent-solid)] px-5 py-2.5 text-[14px] font-medium text-white transition-opacity duration-200 hover:opacity-95"
+              className="inline-flex items-center gap-2 rounded-[10px] bg-[var(--accent-solid)] px-5 py-2.5 text-[14px] font-medium text-white transition-colors duration-200 hover:bg-[var(--accent-solid-hover)]"
             >
               <Download className="h-4 w-4" />
               <span>Download Resume</span>

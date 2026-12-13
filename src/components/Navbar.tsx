@@ -17,7 +17,7 @@ const navItems = [
 ];
 
 export function Navbar() {
-  const { theme, toggleTheme } = useTheme();
+  const { toggleTheme } = useTheme();
   const [activeSection, setActiveSection] = useState<string>("hero");
   const [mobileOpen, setMobileOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -96,8 +96,8 @@ export function Navbar() {
                   className={cn(
                     "rounded-[8px] px-3 py-1.5 text-[14px] font-medium transition-colors duration-200",
                     isActive
-                      ? "bg-[var(--accent-soft)] text-[var(--accent-primary)]"
-                      : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
+                      ? "bg-[var(--bg-hover)] text-[var(--accent-primary)]"
+                      : "text-[var(--text-secondary)] hover:bg-[var(--bg-hover)] hover:text-[var(--text-primary)]"
                   )}
                 >
                   {item.label}
@@ -112,20 +112,18 @@ export function Navbar() {
           <button
             type="button"
             onClick={toggleTheme}
-            aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} theme`}
-            className="inline-flex h-9 w-9 items-center justify-center rounded-[10px] border border-[var(--border)] bg-[var(--bg-card)] text-[var(--text-secondary)] transition-colors duration-200 hover:border-[var(--border-hover)] hover:text-[var(--text-primary)]"
+            aria-label="Toggle color theme"
+            title="Toggle color theme"
+            className="inline-flex h-9 w-9 items-center justify-center rounded-[10px] border border-[var(--border)] bg-[var(--bg-card)] text-[var(--text-secondary)] transition-colors duration-200 hover:border-[var(--border-hover)] hover:bg-[var(--bg-hover)] hover:text-[var(--text-primary)]"
           >
-            {theme === "dark" ? (
-              <Sun className="h-4 w-4" />
-            ) : (
-              <Moon className="h-4 w-4" />
-            )}
+            <Sun className="hidden h-4 w-4 dark:block" />
+            <Moon className="block h-4 w-4 dark:hidden" />
           </button>
 
           <a
             href={profile.resume.filePath}
             download={profile.resume.fileName}
-            className="hidden items-center gap-1.5 rounded-[10px] border border-[var(--border)] bg-[var(--bg-card)] px-3.5 py-1.5 text-[13px] font-medium text-[var(--text-primary)] transition-colors duration-200 hover:border-[var(--accent-primary)] hover:text-[var(--accent-primary)] sm:inline-flex"
+            className="hidden items-center gap-1.5 rounded-[10px] border border-[var(--border)] bg-[var(--bg-card)] px-3.5 py-1.5 text-[13px] font-medium text-[var(--text-primary)] transition-colors duration-200 hover:border-[var(--accent-primary)] hover:bg-[var(--bg-hover)] hover:text-[var(--accent-primary)] sm:inline-flex"
           >
             <Download className="h-3.5 w-3.5 text-[var(--accent-primary)]" />
             <span>Resume</span>
@@ -161,8 +159,8 @@ export function Navbar() {
                     className={cn(
                       "block rounded-[10px] border px-3 py-2 text-[14px] font-medium transition-colors duration-200",
                       isActive
-                        ? "border-[var(--accent-primary)] bg-[var(--accent-soft)] text-[var(--accent-primary)]"
-                        : "border-[var(--border)] text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
+                        ? "border-[var(--accent-primary)] bg-[var(--bg-hover)] text-[var(--accent-primary)]"
+                        : "border-[var(--border)] text-[var(--text-secondary)] hover:bg-[var(--bg-hover)] hover:text-[var(--text-primary)]"
                     )}
                   >
                     {item.label}
@@ -175,7 +173,7 @@ export function Navbar() {
             href={profile.resume.filePath}
             download={profile.resume.fileName}
             onClick={handleLinkClick}
-            className="mt-3 flex w-full items-center justify-center gap-2 rounded-[10px] bg-[var(--accent-solid)] px-4 py-2.5 text-[14px] font-medium text-white transition-opacity duration-200 hover:opacity-90"
+            className="mt-3 flex w-full items-center justify-center gap-2 rounded-[10px] bg-[var(--accent-solid)] px-4 py-2.5 text-[14px] font-medium text-white transition-colors duration-200 hover:bg-[var(--accent-solid-hover)]"
           >
             <Download className="h-4 w-4" />
             <span>Download Resume</span>

@@ -44,8 +44,8 @@ function SkillCard({
       className={cn(
         "flex w-full flex-col justify-between rounded-[14px] border p-5 text-left transition-all duration-200",
         showDetail
-          ? "border-[var(--accent-primary)] bg-[var(--bg-secondary)]"
-          : "border-[var(--border)] bg-[var(--bg-card)] hover:border-[var(--border-hover)]"
+          ? "border-[var(--accent-primary)] bg-[var(--bg-hover)]"
+          : "border-[var(--border)] bg-[var(--bg-card)] hover:border-[var(--border-hover)] hover:bg-[var(--bg-hover)]"
       )}
     >
       <div className="flex w-full items-start justify-between gap-2">
@@ -124,8 +124,8 @@ export function Skills() {
             className={cn(
               "rounded-[10px] border px-3.5 py-2 text-[13px] font-medium transition-colors duration-200",
               selectedCategory === "all"
-                ? "border-[var(--accent-primary)] bg-[var(--accent-soft)] text-[var(--accent-primary)]"
-                : "border-[var(--border)] bg-[var(--bg-card)] text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
+                ? "border-[var(--accent-primary)] bg-[var(--bg-hover)] text-[var(--accent-primary)]"
+                : "border-[var(--border)] bg-[var(--bg-card)] text-[var(--text-secondary)] hover:bg-[var(--bg-hover)] hover:text-[var(--text-primary)]"
             )}
           >
             All Categories
@@ -143,8 +143,8 @@ export function Skills() {
                 className={cn(
                   "inline-flex items-center gap-1.5 rounded-[10px] border px-3.5 py-2 text-[13px] font-medium transition-colors duration-200",
                   active
-                    ? "border-[var(--accent-primary)] bg-[var(--accent-soft)] text-[var(--accent-primary)]"
-                    : "border-[var(--border)] bg-[var(--bg-card)] text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
+                    ? "border-[var(--accent-primary)] bg-[var(--bg-hover)] text-[var(--accent-primary)]"
+                    : "border-[var(--border)] bg-[var(--bg-card)] text-[var(--text-secondary)] hover:bg-[var(--bg-hover)] hover:text-[var(--text-primary)]"
                 )}
               >
                 <Icon className="h-3.5 w-3.5" />

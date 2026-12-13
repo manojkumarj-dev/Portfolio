@@ -145,7 +145,7 @@ function ProjectArchitectureModal({
             <button
               type="button"
               onClick={onClose}
-              className="rounded-[10px] bg-[var(--accent-solid)] px-4 py-2 text-[13px] font-medium text-white transition-opacity duration-200 hover:opacity-90"
+              className="rounded-[10px] bg-[var(--accent-solid)] px-4 py-2 text-[13px] font-medium text-white transition-colors duration-200 hover:bg-[var(--accent-solid-hover)]"
             >
               Close
             </button>
@@ -263,7 +263,7 @@ export function Projects() {
                   <button
                     type="button"
                     onClick={() => setActiveProject(project)}
-                    className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-[10px] border border-[var(--border)] bg-[var(--bg-secondary)] px-3 py-2 text-[13px] font-medium text-[var(--text-primary)] transition-colors duration-200 hover:border-[var(--accent-primary)] hover:text-[var(--accent-primary)]"
+                    className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-[10px] border border-[var(--border)] bg-[var(--bg-secondary)] px-3 py-2 text-[13px] font-medium text-[var(--text-primary)] transition-colors duration-200 hover:border-[var(--accent-primary)] hover:bg-[var(--bg-hover)] hover:text-[var(--accent-primary)]"
                   >
                     <span>Architecture</span>
                     <ArrowRight className="h-3.5 w-3.5" />
@@ -274,7 +274,7 @@ export function Projects() {
                       href={project.githubUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 rounded-[10px] border border-[var(--border)] bg-[var(--bg-secondary)] px-3 py-2 text-[13px] font-medium text-[var(--text-primary)] transition-colors duration-200 hover:border-[var(--accent-primary)] hover:text-[var(--accent-primary)]"
+                      className="inline-flex items-center gap-1.5 rounded-[10px] border border-[var(--border)] bg-[var(--bg-secondary)] px-3 py-2 text-[13px] font-medium text-[var(--text-primary)] transition-colors duration-200 hover:border-[var(--accent-primary)] hover:bg-[var(--bg-hover)] hover:text-[var(--accent-primary)]"
                     >
                       <GitHubIcon className="h-3.5 w-3.5" />
                       <span>GitHub</span>

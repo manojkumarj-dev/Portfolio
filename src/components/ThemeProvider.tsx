@@ -1,6 +1,11 @@
 "use client";
 
-import React, { createContext, useContext, useSyncExternalStore } from "react";
+import React, {
+  createContext,
+  useContext,
+  useEffect,
+  useSyncExternalStore,
+} from "react";
 import { MotionConfig } from "framer-motion";
 
 type Theme = "dark" | "light";
@@ -16,6 +21,21 @@ const ThemeContext = createContext<ThemeContextValue | undefined>(undefined);
 const STORAGE_KEY = "portfolio-theme";
 const THEME_EVENT = "portfolio-theme-change";
 
+function resolveInitialTheme(): Theme {
+  if (typeof window === "undefined") return "dark";
+  try {
+    const saved = localStorage.getItem(STORAGE_KEY);
+    if (saved === "light" || saved === "dark") {
+      return saved;
+    }
+  } catch {
+    // Ignore storage read issues
+  }
+  return window.matchMedia("(prefers-color-scheme: light)").matches
+    ? "light"
+    : "dark";
+}
+
 function subscribeTheme(callback: () => void) {
   window.addEventListener(THEME_EVENT, callback);
   window.addEventListener("storage", callback);
@@ -28,7 +48,8 @@ function subscribeTheme(callback: () => void) {
 function getClientTheme(): Theme {
   if (typeof document === "undefined") return "dark";
   const attr = document.documentElement.getAttribute("data-theme");
-  return attr === "light" ? "light" : "dark";
+  if (attr === "light" || attr === "dark") return attr;
+  return resolveInitialTheme();
 }
 
 function getServerTheme(): Theme {
@@ -42,6 +63,25 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
     getServerTheme
   );
 
+  // Sync with OS theme changes on first visit (when no manual preference is saved)
+  useEffect(() => {
+    const media = window.matchMedia("(prefers-color-scheme: light)");
+    const handleOsChange = () => {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved === "light" || saved === "dark") return;
+      } catch {
+        // Ignore storage read issues
+      }
+      const next: Theme = media.matches ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      window.dispatchEvent(new Event(THEME_EVENT));
+    };
+
+    media.addEventListener("change", handleOsChange);
+    return () => media.removeEventListener("change", handleOsChange);
+  }, []);
+
   const setTheme = (next: Theme) => {
     document.documentElement.setAttribute("data-theme", next);
     try {
@@ -53,7 +93,8 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
   };
 
   const toggleTheme = () => {
-    setTheme(theme === "dark" ? "light" : "dark");
+    const current = getClientTheme();
+    setTheme(current === "dark" ? "light" : "dark");
   };
 
   return (

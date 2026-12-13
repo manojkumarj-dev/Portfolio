@@ -73,7 +73,7 @@ export function Hero() {
             {badges.map((badge) => (
               <span
                 key={badge}
-                className="rounded-[8px] border border-[var(--border)] bg-[var(--bg-card)] px-3 py-1.5 font-mono text-[12px] font-medium text-[var(--text-secondary)]"
+                className="rounded-[8px] border border-[var(--border)] bg-[var(--bg-card)] px-3 py-1.5 text-[13px] font-medium text-[var(--text-secondary)]"
               >
                 {badge}
               </span>
@@ -89,7 +89,7 @@ export function Hero() {
           >
             <a
               href="#projects"
-              className="group inline-flex items-center gap-2 rounded-[10px] bg-[var(--accent-solid)] px-6 py-3 text-[14px] font-medium text-white transition-all duration-200 hover:opacity-95"
+              className="group inline-flex items-center gap-2 rounded-[10px] bg-[var(--accent-solid)] px-6 py-3 text-[14px] font-medium text-white transition-colors duration-200 hover:bg-[var(--accent-solid-hover)]"
             >
               <span>View My Work</span>
               <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" />
@@ -98,7 +98,7 @@ export function Hero() {
             <a
               href={profile.resume.filePath}
               download={profile.resume.fileName}
-              className="inline-flex items-center gap-2 rounded-[10px] border border-[var(--border)] bg-[var(--bg-card)] px-6 py-3 text-[14px] font-medium text-[var(--text-primary)] transition-colors duration-200 hover:border-[var(--accent-primary)] hover:text-[var(--accent-primary)]"
+              className="inline-flex items-center gap-2 rounded-[10px] border border-[var(--border)] bg-[var(--bg-card)] px-6 py-3 text-[14px] font-medium text-[var(--text-primary)] transition-colors duration-200 hover:border-[var(--accent-primary)] hover:bg-[var(--bg-hover)] hover:text-[var(--accent-primary)]"
             >
               <Download className="h-4 w-4 text-[var(--accent-primary)]" />
               <span>Download Resume</span>

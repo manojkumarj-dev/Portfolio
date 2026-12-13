@@ -18,11 +18,11 @@ export default function OpenGraphImage() {
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          backgroundColor: "#0B0F19",
+          backgroundColor: "#0B1120",
           color: "#F8FAFC",
           padding: "72px 80px",
           fontFamily: "sans-serif",
-          border: "1px solid #263244",
+          border: "1px solid #263449",
         }}
       >
         <div
@@ -53,7 +53,7 @@ export default function OpenGraphImage() {
           <div
             style={{
               fontSize: 30,
-              color: "#A1AAB8",
+              color: "#CBD5E1",
               maxWidth: "920px",
               lineHeight: 1.35,
             }}
@@ -67,10 +67,10 @@ export default function OpenGraphImage() {
             display: "flex",
             justifyContent: "space-between",
             alignItems: "center",
-            borderTop: "1px solid #263244",
+            borderTop: "1px solid #263449",
             paddingTop: "28px",
             fontSize: 22,
-            color: "#A1AAB8",
+            color: "#CBD5E1",
           }}
         >
           <span>Backend Engineering · AWS Cloud · AI / GenAI</span>

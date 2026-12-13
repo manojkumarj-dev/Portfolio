@@ -36,11 +36,11 @@ interface ContributionsResponse {
 }
 
 const levelColors: Record<number, string> = {
-  0: "bg-[var(--bg-secondary)] border border-[var(--border)]",
-  1: "bg-blue-950 border border-blue-900/60",
-  2: "bg-blue-800",
-  3: "bg-blue-600",
-  4: "bg-[#60A5FA]",
+  0: "bg-[var(--contrib-0)] border border-[var(--border)]",
+  1: "bg-[var(--contrib-1)]",
+  2: "bg-[var(--contrib-2)]",
+  3: "bg-[var(--contrib-3)]",
+  4: "bg-[var(--contrib-4)]",
 };
 
 export function Achievements() {
@@ -170,7 +170,7 @@ export function Achievements() {
                     Verified
                   </span>
                 </div>
-                <div className="mt-5 font-mono text-[32px] font-semibold tracking-tight text-[var(--text-primary)] sm:text-[36px]">
+                <div className="mt-5 text-[32px] font-semibold tracking-tight text-[var(--text-primary)] tabular-nums sm:text-[36px]">
                   {stat.metric}
                 </div>
                 <div className="mt-1 text-[15px] font-semibold text-[var(--text-primary)]">
@@ -227,7 +227,7 @@ export function Achievements() {
               <button
                 type="submit"
                 disabled={loading || !lookupUsername.trim()}
-                className="inline-flex items-center gap-1.5 rounded-[10px] border border-[var(--border)] bg-[var(--bg-secondary)] px-3.5 py-2 text-[12px] font-medium text-[var(--text-primary)] transition-colors duration-200 hover:border-[var(--accent-primary)] hover:text-[var(--accent-primary)] disabled:opacity-50"
+                className="inline-flex items-center gap-1.5 rounded-[10px] border border-[var(--border)] bg-[var(--bg-secondary)] px-3.5 py-2 text-[12px] font-medium text-[var(--text-primary)] transition-colors duration-200 hover:border-[var(--accent-primary)] hover:bg-[var(--bg-hover)] hover:text-[var(--accent-primary)] disabled:opacity-50"
               >
                 {loading ? (
                   <Loader2 className="h-3.5 w-3.5 animate-spin" />
@@ -269,7 +269,7 @@ export function Achievements() {
           )}
 
           {error && (
-            <div className="mt-6 flex items-center gap-2.5 rounded-[10px] border border-red-500/30 bg-red-500/10 p-4 text-[13px] text-red-300">
+            <div className="mt-6 flex items-center gap-2.5 rounded-[10px] border border-red-500/30 bg-red-500/10 p-4 text-[13px] text-red-700 dark:text-red-300">
               <AlertCircle className="h-4 w-4 shrink-0" />
               <span>{error}</span>
             </div>

@@ -206,7 +206,7 @@ export function Contact() {
                   {errors.name && (
                     <p
                       id="contact-name-error"
-                      className="mt-1 text-[12px] text-red-400"
+                      className="mt-1 text-[12px] text-red-600 dark:text-red-400"
                     >
                       {errors.name}
                     </p>
@@ -234,7 +234,7 @@ export function Contact() {
                   {errors.email && (
                     <p
                       id="contact-email-error"
-                      className="mt-1 text-[12px] text-red-400"
+                      className="mt-1 text-[12px] text-red-600 dark:text-red-400"
                     >
                       {errors.email}
                     </p>
@@ -263,7 +263,7 @@ export function Contact() {
                 {errors.subject && (
                   <p
                     id="contact-subject-error"
-                    className="mt-1 text-[12px] text-red-400"
+                    className="mt-1 text-[12px] text-red-600 dark:text-red-400"
                   >
                     {errors.subject}
                   </p>
@@ -291,7 +291,7 @@ export function Contact() {
                 {errors.message && (
                   <p
                     id="contact-message-error"
-                    className="mt-1 text-[12px] text-red-400"
+                    className="mt-1 text-[12px] text-red-600 dark:text-red-400"
                   >
                     {errors.message}
                   </p>
@@ -309,7 +309,7 @@ export function Contact() {
               <div className="flex flex-wrap items-center gap-3 pt-1">
                 <button
                   type="submit"
-                  className="inline-flex items-center gap-2 rounded-[10px] bg-[var(--accent-solid)] px-5 py-2.5 text-[14px] font-medium text-white transition-opacity duration-200 hover:opacity-95"
+                  className="inline-flex items-center gap-2 rounded-[10px] bg-[var(--accent-solid)] px-5 py-2.5 text-[14px] font-medium text-white transition-colors duration-200 hover:bg-[var(--accent-solid-hover)]"
                 >
                   <Send className="h-4 w-4" />
                   <span>Compose Email</span>
@@ -319,7 +319,7 @@ export function Contact() {
                   <button
                     type="button"
                     onClick={handleCopyMessage}
-                    className="inline-flex items-center gap-1.5 rounded-[10px] border border-[var(--border)] bg-[var(--bg-secondary)] px-4 py-2.5 text-[13px] font-medium text-[var(--text-primary)] transition-colors duration-200 hover:border-[var(--accent-primary)]"
+                    className="inline-flex items-center gap-1.5 rounded-[10px] border border-[var(--border)] bg-[var(--bg-secondary)] px-4 py-2.5 text-[13px] font-medium text-[var(--text-primary)] transition-colors duration-200 hover:border-[var(--accent-primary)] hover:bg-[var(--bg-hover)]"
                   >
                     {copied ? (
                       <>
