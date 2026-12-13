@@ -1,0 +1,118 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2889 >>
+stream
+BT
+/F2 18 Tf
+50 755 Td (MANOJ KUMAR) Tj
+-50 -755 Td
+/F1 11 Tf
+50 733 Td (Software Engineer | Backend & Cloud Engineering | AI/GenAI Enthusiast) Tj
+-50 -733 Td
+/F1 9.5 Tf
+50 717 Td (Chennai, Tamil Nadu, India  |  Open to Chennai, Hybrid & Remote \(India\)) Tj
+-50 -717 Td
+/F2 11.5 Tf
+50 693 Td (PROFESSIONAL SUMMARY) Tj
+-50 -693 Td
+/F1 10 Tf
+50 677 Td (Software Engineer with 2.6+ years of experience in backend development and cloud-based) Tj
+-50 -677 Td
+/F1 10 Tf
+50 663 Td (application engineering. Currently at IRIS Software Group contributing to UK tax filing) Tj
+-50 -663 Td
+/F1 10 Tf
+50 649 Td (and accounting software on AWS, while expanding into LLMs, RAG, and AI engineering.) Tj
+-50 -649 Td
+/F2 11.5 Tf
+50 627 Td (WORK EXPERIENCE) Tj
+-50 -627 Td
+/F2 10.5 Tf
+50 611 Td (IRIS Software Group - Software Engineer Associate \(June 2024 - Present\) | Chennai) Tj
+-50 -611 Td
+/F1 9.5 Tf
+50 596 Td (Project: IRIS Elements - Taxfiler \(Cloud-based UK tax filing and accounting software\)) Tj
+-50 -596 Td
+/F1 9.5 Tf
+50 581 Td (- Backend application development using PHP and Laravel; frontend integration with JavaScript.) Tj
+-50 -581 Td
+/F1 9.5 Tf
+50 567 Td (- Serverless AWS engineering with AWS Lambda, SQS, EventBridge, IAM, EC2, and S3.) Tj
+-50 -567 Td
+/F1 9.5 Tf
+50 553 Td (- Infrastructure with Terraform, containers with Docker, CI/CD with TeamCity, Bitbucket & Jira.) Tj
+-50 -553 Td
+/F2 11.5 Tf
+50 531 Td (TECHNICAL SKILLS) Tj
+-50 -531 Td
+/F1 9.5 Tf
+50 515 Td (Backend: PHP, Laravel, JavaScript, Python, REST APIs) Tj
+-50 -515 Td
+/F1 9.5 Tf
+50 501 Td (Cloud & DevOps: AWS Lambda, SQS, EventBridge, IAM, EC2, S3, Docker, Terraform, CI/CD) Tj
+-50 -501 Td
+/F1 9.5 Tf
+50 487 Td (AI & ML \(Learning/Building\): NumPy, Pandas, SciPy, Matplotlib, PyTorch, Transformers,) Tj
+-50 -487 Td
+/F1 9.5 Tf
+50 473 Td (LLMs, Prompt Engineering, OpenAI API, Ollama, RAG, LangChain, LangGraph) Tj
+-50 -473 Td
+/F1 9.5 Tf
+50 459 Td (Tools: Git, GitHub, Bitbucket, TeamCity, Jira, Cursor, Visual Studio Code) Tj
+-50 -459 Td
+/F2 11.5 Tf
+50 437 Td (ENGINEERING ACTIVITY & PROPOSED PROJECTS) Tj
+-50 -437 Td
+/F1 9.5 Tf
+50 421 Td (Metrics: 200+ Pull Requests  |  600+ GitHub Contributions  |  2.6+ Years Experience) Tj
+-50 -421 Td
+/F1 9.5 Tf
+50 406 Td (1. AI-Powered Document Intelligence Platform \(Proposed Concept: Python, RAG, FastAPI\)) Tj
+-50 -406 Td
+/F1 9.5 Tf
+50 392 Td (2. Intelligent Knowledge Assistant \(Proposed Concept: Python, LangChain, Vector DB, RAG\)) Tj
+-50 -392 Td
+/F1 9.5 Tf
+50 378 Td (3. Cloud-Based Backend Application \(Proposed Concept: PHP, Laravel, Lambda, SQS, S3, Docker\)) Tj
+-50 -378 Td
+/F2 11.5 Tf
+50 356 Td (EDUCATION) Tj
+-50 -356 Td
+/F1 10 Tf
+50 340 Td (Bachelor of Engineering / Technology in Computer Science & Engineering) Tj
+-50 -340 Td
+/F1 8.5 Tf
+50 320 Td (\(Placeholder Portfolio PDF - replace public/resume/Manoj_Kumar_Resume.pdf with final CV\)) Tj
+-50 -320 Td
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000003191 00000 n 
+0000003261 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3336
+%%EOF
